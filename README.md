@@ -15,4 +15,3 @@ I’m especially interested in healthcare. In a hospital information system prot
 | [Data Validator MCP](https://github.com/antonispaterakis/data-validator-mcp) | Flags potentially mislabeled training data by comparing similar examples and asking an LLM to review the suspicious ones. |
 | [University MCP](https://github.com/antonispaterakis/university-mcp) | Gives students a way to ask Claude about their courses, timetable, and deadlines. |
 | [Project APE](https://github.com/antonispaterakis/project-ape) | A React and TypeScript experiment that adjusts the difficulty of cognitive tasks based on how you answer. |
-| [AI Empire](https://github.com/antonispaterakis/ai-empire) | A Python and CrewAI prototype for planning and assembling short-form video content with specialized agents. |
