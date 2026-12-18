@@ -12,6 +12,6 @@ I’m especially interested in healthcare. In a hospital information system prot
 
 | Project | What it does |
 | --- | --- |
-| [Data Validator MCP](https://github.com/antonispaterakis/data-validator-mcp) | Flags potentially mislabeled training data by comparing similar examples and asking an LLM to review the suspicious ones. |
-| [University MCP](https://github.com/antonispaterakis/university-mcp) | Gives students a way to ask Claude about their courses, timetable, and deadlines. |
-| [Project APE](https://github.com/antonispaterakis/project-ape) | A React and TypeScript experiment that adjusts the difficulty of cognitive tasks based on how you answer. |
+| [ViralSignal](https://github.com/antonispaterakis/ViralSignal) | Tests whether signals in YouTube video metadata hold up statistically. The validator is implemented; the larger pipeline is a design. |
+| [Data Validator MCP](https://github.com/antonispaterakis/data-validator-mcp) | Compares similar training examples and uses a local model to help flag possible label errors for human review. It leaves the labels unchanged. |
+| Course Planner (private) | Helps students plan which courses to take and track how their choices count toward degree requirements. |
