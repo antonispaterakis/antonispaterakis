@@ -14,4 +14,4 @@ I’m especially interested in healthcare. In a hospital information system prot
 | --- | --- |
 | [ViralSignal](https://github.com/antonispaterakis/ViralSignal) | Tests whether signals in YouTube video metadata hold up statistically. The validator is implemented; the larger pipeline is a design. |
 | [Data Validator MCP](https://github.com/antonispaterakis/data-validator-mcp) | Compares similar training examples and uses a local model to help flag possible label errors for human review. It leaves the labels unchanged. |
-| Course Planner (private) | Helps students plan which courses to take and track how their choices count toward degree requirements. |
+| [Course Planner Demo](https://github.com/antonispaterakis/course-planner-demo) | Helps students plan which courses to take and track how their choices count toward degree requirements. |
